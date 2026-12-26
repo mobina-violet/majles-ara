@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import Image from "next/image";
 
-const logos = Array.from({ length: 24 }, (_, i) => `/brands/brand${i + 1}.png`);
+const logos = Array.from({ length: 23 }, (_, i) => `/brands/brand${i + 1}.png`);
 export default function Brands() {
   const trackRef = useRef<HTMLUListElement>(null);
   const drag = useRef({ active: false, startX: 0, startScroll: 0 });

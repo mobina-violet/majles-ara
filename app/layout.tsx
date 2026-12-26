@@ -7,6 +7,7 @@ const vazir = Vazirmatn({ subsets: ["arabic"] });
 export const metadata: Metadata = {
   title: "مجلس آرا - خدمات پذیرایی و تشریفات",
   icons: { icon: "/icon.png" },
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({

@@ -46,8 +46,4 @@ npm run dev
 ```
 
 ## توسعه‌دهنده
-<<<<<<< HEAD
-
-=======
->>>>>>> be8b1e7380e7e337afc4d5c8785b9498b637ccae
 مبینا - [github.com/mobina-violet](https://github.com/mobina-violet)

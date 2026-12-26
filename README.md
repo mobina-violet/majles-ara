@@ -25,12 +25,6 @@ Next.js (App Router) ، React ، TypeScript ، Tailwind CSS ، lottie-react ، l
 
 فقط صفحه‌ی اصلی پیاده‌سازی شده است. لینک‌های داخلی و فرم خبرنامه نمایشی هستند.
 
-## اجرا
-=======
->>>>>>> be8b1e7380e7e337afc4d5c8785b9498b637ccae
-
-![نمای صفحه](docs/screenshot.png)
-
 ## تکنولوژی‌ها
 Next.js (App Router) ، React ، TypeScript ، Tailwind CSS ، lottie-react ، lucide-react
 

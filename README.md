@@ -4,7 +4,6 @@
 طرح و محتوا از [majlesaragroup.com](https://majlesaragroup.com/) گرفته شده و فقط برای نمایش مهارت است.
 
 - **دمو:** https://YOUR-SITE.netlify.app
-- **ویدیو:** YOUR-VIDEO-LINK
 
 ![نمای صفحه](docs/screenshot.png)
 

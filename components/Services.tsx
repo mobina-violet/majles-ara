@@ -5,7 +5,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { services } from "@/data/Services";
 
-function ServiceCard({ title, index }: { title: string; index: number }) {
+type CardProps = {
+  title: string;
+  index: number;
+  flipped: boolean;
+  onFlip: () => void;
+};
+
+function ServiceCard({ title, index, flipped, onFlip }: CardProps) {
   const ref = useRef<HTMLLIElement>(null);
   const [visible, setVisible] = useState(false);
 
@@ -30,8 +37,22 @@ function ServiceCard({ title, index }: { title: string; index: number }) {
         visible ? "translate-y-0 opacity-100" : "translate-y-16 opacity-0"
       }`}
     >
-      <Link href="#" className="group block aspect-[315/230] perspective-[1000px]">
-        <div className="relative h-full w-full transition-transform duration-700 transform-3d group-hover:-rotate-x-180 group-focus-visible:-rotate-x-180 motion-reduce:transition-none">
+      <Link
+        href="#"
+        onClick={(e) => {
+          // تو گوشی (بدون hover) لمس اول کارت رو می‌چرخونه، لمس دوم وارد لینک می‌شه
+          if (window.matchMedia("(hover: none)").matches && !flipped) {
+            e.preventDefault();
+            onFlip();
+          }
+        }}
+        className="group block aspect-[315/230] perspective-[1000px]"
+      >
+        <div
+          className={`relative h-full w-full transition-transform duration-700 transform-3d group-hover:-rotate-x-180 group-focus-visible:-rotate-x-180 motion-reduce:transition-none ${
+            flipped ? "-rotate-x-180" : ""
+          }`}
+        >
           {/* روی کارت */}
           <div className="absolute inset-0 overflow-hidden rounded-xl shadow-lg backface-hidden">
             <Image
@@ -77,6 +98,9 @@ function ServiceCard({ title, index }: { title: string; index: number }) {
 }
 
 export default function Services() {
+  // شماره‌ی کارتی که الان چرخیده (فقط یکی هم‌زمان)
+  const [flippedCard, setFlippedCard] = useState<number | null>(null);
+
   return (
     <section id="services" className="mx-auto max-w-[1366px] px-4 py-16">
       <header className="mb-6 text-center">
@@ -88,7 +112,13 @@ export default function Services() {
 
       <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {services.map((title, i) => (
-          <ServiceCard key={title} title={title} index={i} />
+          <ServiceCard
+            key={title}
+            title={title}
+            index={i}
+            flipped={flippedCard === i}
+            onFlip={() => setFlippedCard(i)}
+          />
         ))}
       </ul>
     </section>

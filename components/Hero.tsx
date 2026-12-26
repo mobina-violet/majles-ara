@@ -26,7 +26,7 @@ export default function Hero() {
         />
       </div>
 
-      <div className="relative mx-auto flex h-full max-w-[1366px] items-center justify-center px-4 lg:justify-start">
+      <div className="relative mx-auto flex h-full max-w-[1366px] items-start justify-center px-4 pt-8 lg:items-center lg:justify-start lg:pt-0">
         <div className="w-full max-w-[460px] text-center">
           <Reveal>
             <p className="text-xl font-bold">خدمات پذیرایی و تشریفات</p>
@@ -46,16 +46,16 @@ export default function Hero() {
           </Reveal>
 
           <Reveal delay={600}>
-            <div className="mt-6 flex justify-center gap-5">
+            <div className="mt-4 flex flex-col items-center gap-2 lg:mt-6 lg:flex-row lg:justify-center lg:gap-5">
               <a
                 href="#services"
-                className="flex items-center gap-2 whitespace-nowrap rounded-full bg-brand px-5 py-2.5 font-bold text-white lg:px-7"
+                className="flex w-40 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-brand py-2 text-sm font-bold text-white lg:w-auto lg:px-7 lg:py-2.5 lg:text-base"
               >
                 مشاهده خدمات <ArrowLeft size={18} />
               </a>
               <Link
                 href="#"
-                className="flex items-center gap-2 whitespace-nowrap rounded-full border border-brand px-5 py-2.5 font-bold lg:px-7"
+                className="flex w-40 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-brand py-2 text-sm font-bold lg:w-auto lg:px-7 lg:py-2.5 lg:text-base"
               >
                 ارتباط با ما <Phone size={18} />
               </Link>

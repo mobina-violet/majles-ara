@@ -4,6 +4,7 @@
 طرح و محتوا از [majlesaragroup.com](https://majlesaragroup.com/) گرفته شده و فقط برای نمایش مهارت است.
 
 - **دمو:** https://YOUR-SITE.netlify.app
+<<<<<<< HEAD
 
 ![نمای صفحه](public/docs/screenshot.png)
 
@@ -25,12 +26,34 @@ Next.js (App Router) ، React ، TypeScript ، Tailwind CSS ، lottie-react ، l
 فقط صفحه‌ی اصلی پیاده‌سازی شده است. لینک‌های داخلی و فرم خبرنامه نمایشی هستند.
 
 ## اجرا
+=======
+>>>>>>> be8b1e7380e7e337afc4d5c8785b9498b637ccae
 
+![نمای صفحه](docs/screenshot.png)
+
+## تکنولوژی‌ها
+Next.js (App Router) ، React ، TypeScript ، Tailwind CSS ، lottie-react ، lucide-react
+
+## امکانات
+- طراحی راست‌چین و ریسپانسیو
+- منوی کشویی دسکتاپ و منوی موبایل
+- شمارنده‌ی متحرک
+- کارت‌های خدمات با انیمیشن ورود و چرخش سه‌بعدی
+- اسلایدر برندها و مقالات
+- آکاردئون سوالات متداول با انیمیشن Lottie
+
+## محدوده‌ی کار
+فقط صفحه‌ی اصلی پیاده‌سازی شده است. لینک‌های داخلی و فرم خبرنامه نمایشی هستند.
+
+## اجرا
 ```bash
 npm install
 npm run dev
 ```
 
 ## توسعه‌دهنده
+<<<<<<< HEAD
 
+=======
+>>>>>>> be8b1e7380e7e337afc4d5c8785b9498b637ccae
 مبینا - [github.com/mobina-violet](https://github.com/mobina-violet)

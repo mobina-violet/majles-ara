@@ -5,6 +5,7 @@
 
 - **دمو:** https://YOUR-SITE.netlify.app
 <<<<<<< HEAD
+=======
 
 ![نمای صفحه](public/docs/screenshot.png)
 
@@ -24,6 +25,11 @@ Next.js (App Router) ، React ، TypeScript ، Tailwind CSS ، lottie-react ، l
 ## محدوده‌ی کار
 
 فقط صفحه‌ی اصلی پیاده‌سازی شده است. لینک‌های داخلی و فرم خبرنامه نمایشی هستند.
+
+## اجرا
+>>>>>>> 3b50a45 (fix logo)
+
+![نمای صفحه](docs/screenshot.png)
 
 ## تکنولوژی‌ها
 Next.js (App Router) ، React ، TypeScript ، Tailwind CSS ، lottie-react ، lucide-react
@@ -46,4 +52,8 @@ npm run dev
 ```
 
 ## توسعه‌دهنده
+<<<<<<< HEAD
+=======
+
+>>>>>>> 3b50a45 (fix logo)
 مبینا - [github.com/mobina-violet](https://github.com/mobina-violet)
